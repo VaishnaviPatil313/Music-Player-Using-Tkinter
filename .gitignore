@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code Code Runner temp file
+tempCodeRunnerFile.py
+
+# Trained model weights (remove this line if you want to upload the saved model)
+model/*.pth
+
+# Virtual environments & secrets (good to keep in case you add them later)
+venv/
+.venv/
+.env
